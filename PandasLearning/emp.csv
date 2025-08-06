@@ -1,0 +1,13 @@
+id,name,city,Age,Address,Sal
+100,Narasimha,Bangalore,30,Varthur,1000
+200,Sujatha,Hyderabad,25,Marathahalli,300
+300,Gopi,Guntore,40,Bellandur,4000
+400,Ram,Tenali,32,E-city,5000
+500,Gopal,Anantapur,27,Bommanahalli,12000
+600,Nagarjuna,Madanapalli,26,Varthur,
+700,,Bangalore,30,Marathahalli,
+100,Narasimha,Bangalore,30,Varthur,1000
+200,Sujatha,Hyderabad,25,Marathahalli,300
+300,Gopi,Guntore,40,Bellandur,4000
+400,Ram,Tenali,32,E-city,5000
+500,Gopal,Anantapur,27,Bommanahalli,12000
