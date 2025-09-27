@@ -1,0 +1,32 @@
+<inventory>
+    <item>
+        <product_id>101</product_id>
+        <store_id>1</store_id>
+        <quantity_on_hand>50</quantity_on_hand>
+        <last_updated>2024-09-01</last_updated>
+    </item>
+    <item>
+        <product_id>102</product_id>
+        <store_id>1</store_id>
+        <quantity_on_hand>30</quantity_on_hand>
+        <last_updated>2024-09-05</last_updated>
+    </item>
+    <item>
+        <product_id>103</product_id>
+        <store_id>2</store_id>
+        <quantity_on_hand>75</quantity_on_hand>
+        <last_updated>2024-09-07</last_updated>
+    </item>
+    <item>
+        <product_id>104</product_id>
+        <store_id>3</store_id>
+        <quantity_on_hand>20</quantity_on_hand>
+        <last_updated>2024-09-10</last_updated>
+    </item>
+    <item>
+        <product_id>105</product_id>
+        <store_id>2</store_id>
+        <quantity_on_hand>90</quantity_on_hand>
+        <last_updated>2024-09-12</last_updated>
+    </item>
+</inventory>

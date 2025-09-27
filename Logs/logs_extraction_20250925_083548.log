@@ -1,0 +1,238 @@
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Data_Extraction.py:15 Test case execution for sales data extraction has started...
+INFO     CommonUtils.utils:utils.py:44 df_expected data in the file is..     sales_id  product_id  store_id  quantity  price   sale_date region
+0          1         101         1        10     15  01-09-2024   High
+1          2         102         1         5     25  01-09-2024    Low
+2          3         103         2         7     20  02-09-2024   High
+3          4         104         2         3     30  03-09-2024    Low
+4          5         105         1        12     12  05-09-2024   High
+5          6         106         3         8     18  06-09-2024    Low
+6          7         107         1         4     22  07-09-2024   High
+7          8         108         2         6     19  08-09-2024    Low
+8          9         109         3        11     19  09-09-2024   High
+9         10         110         4         9     17  10-09-2024    Low
+10        11         101         4        15     14  11-09-2024   High
+11        12         102         5         9     27  12-09-2024    Low
+INFO     CommonUtils.utils:utils.py:46 actual data in the db is..     sales_id  product_id  store_id  quantity  price   sale_date region
+0          1         101         1        10     15  01-09-2024   High
+1          2         102         1         5     25  01-09-2024    Low
+2          3         103         2         7     20  02-09-2024   High
+3          4         104         2         3     30  03-09-2024    Low
+4          5         105         1        12     12  05-09-2024   High
+5          6         106         3         8     18  06-09-2024    Low
+6          7         107         1         4     22  07-09-2024   High
+7          8         108         2         6     19  08-09-2024    Low
+8          9         109         3        11     19  09-09-2024   High
+9         10         110         4         9     17  10-09-2024    Low
+10        11         101         4        15     14  11-09-2024   High
+11        12         102         5         9     27  12-09-2024    Low
+INFO     CommonUtils.utils:test_Data_Extraction.py:26 Test case execution for sales data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Data_Extraction.py:31 Test case execution for product data extraction has started...
+INFO     CommonUtils.utils:utils.py:44 df_expected data in the file is..    product_id        product_name     category  price  stock_quantity    brand  rating
+0         101           iPhone 15  Smartphones    999              50    Apple     4.8
+1         102  Samsung Galaxy S23  Smartphones    899              75  Samsung     4.7
+2         103         Dell XPS 13      Laptops   1200              30     Dell     4.6
+3         104      MacBook Pro 14      Laptops   2000              25    Apple     4.9
+4         105     Sony WH-1000XM5   Headphones    350             100     Sony     4.7
+5         106       Nike Air Zoom     Sneakers    120             200     Nike     4.5
+6         107      Samsung 55" TV  Electronics    700              40  Samsung     4.4
+7         108    Philips Hue Bulb   Smart Home     50             500  Philips     4.8
+8         109     Fitbit Charge 5    Wearables    150             150   Fitbit     4.6
+9         110   Kindle Paperwhite     eReaders    130              80   Amazon     4.7
+INFO     CommonUtils.utils:utils.py:46 actual data in the db is..    product_id        product_name     category  price  stock_quantity    brand  rating
+0         101           iPhone 15  Smartphones    999              50    Apple     4.8
+1         102  Samsung Galaxy S23  Smartphones    899              75  Samsung     4.7
+2         103         Dell XPS 13      Laptops   1200              30     Dell     4.6
+3         104      MacBook Pro 14      Laptops   2000              25    Apple     4.9
+4         105     Sony WH-1000XM5   Headphones    350             100     Sony     4.7
+5         106       Nike Air Zoom     Sneakers    120             200     Nike     4.5
+6         107      Samsung 55" TV  Electronics    700              40  Samsung     4.4
+7         108    Philips Hue Bulb   Smart Home     50             500  Philips     4.8
+8         109     Fitbit Charge 5    Wearables    150             150   Fitbit     4.6
+9         110   Kindle Paperwhite     eReaders    130              80   Amazon     4.7
+INFO     CommonUtils.utils:test_Data_Extraction.py:41 Test case execution for product data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Data_Extraction.py:46 Test case execution for supplier data extraction has started...
+INFO     CommonUtils.utils:utils.py:44 df_expected data in the file is..    supplier_id        supplier_name contact_name        contact_email contact_phone country  rating last_order_date
+0            1     ABC Distributors     John Doe  johndoe@abcdist.com   +1-555-0100     USA     4.8      2024-11-20
+1            2     Rao Distributors         Nara       nara@yahoo.com   +1-555-0100     IND     4.5      2024-11-20
+2            3  Amazon Distributors         Suja       suja@gamil.com   +1-555-0100      UK     4.9      2024-11-20
+INFO     CommonUtils.utils:utils.py:46 actual data in the db is..    supplier_id        supplier_name contact_name        contact_email contact_phone country  rating last_order_date
+0            1     ABC Distributors     John Doe  johndoe@abcdist.com   +1-555-0100     USA     4.8      2024-11-20
+1            2     Rao Distributors         Nara       nara@yahoo.com   +1-555-0100     IND     4.5      2024-11-20
+2            3  Amazon Distributors         Suja       suja@gamil.com   +1-555-0100      UK     4.9      2024-11-20
+INFO     CommonUtils.utils:test_Data_Extraction.py:56 Test case execution for supplier data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Data_Extraction.py:60 Test case execution for inventory data extraction has started...
+INFO     CommonUtils.utils:utils.py:44 df_expected data in the file is..    product_id  store_id  quantity_on_hand last_updated
+0         101         1                50   2024-09-01
+1         102         1                30   2024-09-05
+2         103         2                75   2024-09-07
+3         104         3                20   2024-09-10
+4         105         2                90   2024-09-12
+INFO     CommonUtils.utils:utils.py:46 actual data in the db is..    product_id  store_id  quantity_on_hand last_updated
+0         101         1                50   2024-09-01
+1         102         1                30   2024-09-05
+2         103         2                75   2024-09-07
+3         104         3                20   2024-09-10
+4         105         2                90   2024-09-12
+INFO     CommonUtils.utils:test_Data_Extraction.py:71 Test case execution for inventory data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:26 Oracle connection is getting established...
+INFO     conftest:conftest.py:29 Oracle connection has been established...
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Data_Extraction.py:75 Test case execution for stores data extraction has started...
+INFO     CommonUtils.utils:utils.py:52 df_expected data in the db is..    store_id    store_name
+0         1       Walmart
+1         2        Target
+2         3      Best Buy
+3         4        Costco
+4         5    Home Depot
+5         6        Lowe's
+6         7   Apple Store
+7         8          IKEA
+8         9     Walgreens
+9        10  CVS Pharmacy
+INFO     CommonUtils.utils:utils.py:54 actual data in the db is..    store_id    store_name
+0         1       Walmart
+1         2        Target
+2         3      Best Buy
+3         4        Costco
+4         5    Home Depot
+5         6        Lowe's
+6         7   Apple Store
+7         8          IKEA
+8         9     Walgreens
+9        10  CVS Pharmacy
+INFO     CommonUtils.utils:test_Data_Extraction.py:85 Test case execution for stores data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:32 Oracle connection has been closed...
+INFO     CommonUtils.utils:test_Data_Quality.py:15 Test case File availability check started...
+INFO     CommonUtils.utils:test_Data_Quality.py:22 Test case File availability check completed...
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Transform.py:15 Test case execution for sales data extraction has started...
+INFO     CommonUtils.utils:utils.py:44 df_expected data in the file is..     sales_id  product_id  store_id  quantity  price   sale_date region
+0          1         101         1        10     15  01-09-2024   High
+1          2         102         1         5     25  01-09-2024    Low
+2          3         103         2         7     20  02-09-2024   High
+3          4         104         2         3     30  03-09-2024    Low
+4          5         105         1        12     12  05-09-2024   High
+5          6         106         3         8     18  06-09-2024    Low
+6          7         107         1         4     22  07-09-2024   High
+7          8         108         2         6     19  08-09-2024    Low
+8          9         109         3        11     19  09-09-2024   High
+9         10         110         4         9     17  10-09-2024    Low
+10        11         101         4        15     14  11-09-2024   High
+11        12         102         5         9     27  12-09-2024    Low
+INFO     CommonUtils.utils:utils.py:46 actual data in the db is..     sales_id  product_id  store_id  quantity  price   sale_date region
+0          1         101         1        10     15  01-09-2024   High
+1          2         102         1         5     25  01-09-2024    Low
+2          3         103         2         7     20  02-09-2024   High
+3          4         104         2         3     30  03-09-2024    Low
+4          5         105         1        12     12  05-09-2024   High
+5          6         106         3         8     18  06-09-2024    Low
+6          7         107         1         4     22  07-09-2024   High
+7          8         108         2         6     19  08-09-2024    Low
+8          9         109         3        11     19  09-09-2024   High
+9         10         110         4         9     17  10-09-2024    Low
+10        11         101         4        15     14  11-09-2024   High
+11        12         102         5         9     27  12-09-2024    Low
+INFO     CommonUtils.utils:test_Transform.py:26 Test case execution for sales data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Transform.py:31 Test case execution for product data extraction has started...
+INFO     CommonUtils.utils:utils.py:44 df_expected data in the file is..    product_id        product_name     category  price  stock_quantity    brand  rating
+0         101           iPhone 15  Smartphones    999              50    Apple     4.8
+1         102  Samsung Galaxy S23  Smartphones    899              75  Samsung     4.7
+2         103         Dell XPS 13      Laptops   1200              30     Dell     4.6
+3         104      MacBook Pro 14      Laptops   2000              25    Apple     4.9
+4         105     Sony WH-1000XM5   Headphones    350             100     Sony     4.7
+5         106       Nike Air Zoom     Sneakers    120             200     Nike     4.5
+6         107      Samsung 55" TV  Electronics    700              40  Samsung     4.4
+7         108    Philips Hue Bulb   Smart Home     50             500  Philips     4.8
+8         109     Fitbit Charge 5    Wearables    150             150   Fitbit     4.6
+9         110   Kindle Paperwhite     eReaders    130              80   Amazon     4.7
+INFO     CommonUtils.utils:utils.py:46 actual data in the db is..    product_id        product_name     category  price  stock_quantity    brand  rating
+0         101           iPhone 15  Smartphones    999              50    Apple     4.8
+1         102  Samsung Galaxy S23  Smartphones    899              75  Samsung     4.7
+2         103         Dell XPS 13      Laptops   1200              30     Dell     4.6
+3         104      MacBook Pro 14      Laptops   2000              25    Apple     4.9
+4         105     Sony WH-1000XM5   Headphones    350             100     Sony     4.7
+5         106       Nike Air Zoom     Sneakers    120             200     Nike     4.5
+6         107      Samsung 55" TV  Electronics    700              40  Samsung     4.4
+7         108    Philips Hue Bulb   Smart Home     50             500  Philips     4.8
+8         109     Fitbit Charge 5    Wearables    150             150   Fitbit     4.6
+9         110   Kindle Paperwhite     eReaders    130              80   Amazon     4.7
+INFO     CommonUtils.utils:test_Transform.py:41 Test case execution for product data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Transform.py:46 Test case execution for supplier data extraction has started...
+INFO     CommonUtils.utils:utils.py:44 df_expected data in the file is..    supplier_id        supplier_name contact_name        contact_email contact_phone country  rating last_order_date
+0            1     ABC Distributors     John Doe  johndoe@abcdist.com   +1-555-0100     USA     4.8      2024-11-20
+1            2     Rao Distributors         Nara       nara@yahoo.com   +1-555-0100     IND     4.5      2024-11-20
+2            3  Amazon Distributors         Suja       suja@gamil.com   +1-555-0100      UK     4.9      2024-11-20
+INFO     CommonUtils.utils:utils.py:46 actual data in the db is..    supplier_id        supplier_name contact_name        contact_email contact_phone country  rating last_order_date
+0            1     ABC Distributors     John Doe  johndoe@abcdist.com   +1-555-0100     USA     4.8      2024-11-20
+1            2     Rao Distributors         Nara       nara@yahoo.com   +1-555-0100     IND     4.5      2024-11-20
+2            3  Amazon Distributors         Suja       suja@gamil.com   +1-555-0100      UK     4.9      2024-11-20
+INFO     CommonUtils.utils:test_Transform.py:56 Test case execution for supplier data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Transform.py:60 Test case execution for inventory data extraction has started...
+INFO     CommonUtils.utils:utils.py:44 df_expected data in the file is..    product_id  store_id  quantity_on_hand last_updated
+0         101         1                50   2024-09-01
+1         102         1                30   2024-09-05
+2         103         2                75   2024-09-07
+3         104         3                20   2024-09-10
+4         105         2                90   2024-09-12
+INFO     CommonUtils.utils:utils.py:46 actual data in the db is..    product_id  store_id  quantity_on_hand last_updated
+0         101         1                50   2024-09-01
+1         102         1                30   2024-09-05
+2         103         2                75   2024-09-07
+3         104         3                20   2024-09-10
+4         105         2                90   2024-09-12
+INFO     CommonUtils.utils:test_Transform.py:71 Test case execution for inventory data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:26 Oracle connection is getting established...
+INFO     conftest:conftest.py:29 Oracle connection has been established...
+INFO     conftest:conftest.py:36 MySQL connection is getting established...
+INFO     conftest:conftest.py:38 MySQL connection has been established...
+INFO     CommonUtils.utils:test_Transform.py:75 Test case execution for stores data extraction has started...
+INFO     CommonUtils.utils:utils.py:52 df_expected data in the db is..    store_id    store_name
+0         1       Walmart
+1         2        Target
+2         3      Best Buy
+3         4        Costco
+4         5    Home Depot
+5         6        Lowe's
+6         7   Apple Store
+7         8          IKEA
+8         9     Walgreens
+9        10  CVS Pharmacy
+INFO     CommonUtils.utils:utils.py:54 actual data in the db is..    store_id    store_name
+0         1       Walmart
+1         2        Target
+2         3      Best Buy
+3         4        Costco
+4         5    Home Depot
+5         6        Lowe's
+6         7   Apple Store
+7         8          IKEA
+8         9     Walgreens
+9        10  CVS Pharmacy
+INFO     CommonUtils.utils:test_Transform.py:85 Test case execution for stores data extraction has completed...
+INFO     conftest:conftest.py:41 MySQL connection has been closed...
+INFO     conftest:conftest.py:32 Oracle connection has been closed...

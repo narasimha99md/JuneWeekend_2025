@@ -1,0 +1,32 @@
+[
+  {
+    "supplier_id": 1,
+    "supplier_name": "ABC Distributors",
+    "contact_name": "John Doe",
+    "contact_email": "johndoe@abcdist.com",
+    "contact_phone": "+1-555-0100",
+    "country": "USA",
+    "rating": 4.8,
+    "last_order_date": "2024-11-20"
+  },
+    {
+    "supplier_id": 2,
+    "supplier_name": "Rao Distributors",
+    "contact_name": "Nara",
+    "contact_email": "nara@yahoo.com",
+    "contact_phone": "+1-555-0100",
+    "country": "IND",
+    "rating": 4.5,
+    "last_order_date": "2024-11-20"
+  },
+  {
+    "supplier_id": 3,
+    "supplier_name": "Amazon Distributors",
+    "contact_name": "Suja",
+    "contact_email": "suja@gamil.com",
+    "contact_phone": "+1-555-0100",
+    "country": "UK",
+    "rating": 4.9,
+    "last_order_date": "2024-11-20"
+  }
+   ]

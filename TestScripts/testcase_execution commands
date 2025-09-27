@@ -1,0 +1,24 @@
+
+'''
+pytest .\TestScripts\test_Data_Extraction.py -v -s `--html=Reports/test_results.html --self-contained-html `
+   --log-file=Logs/logs_extraction.log --log-file-level=INFO `
+   --log-cli-level=INFO
+
+   (or)
+# pytest .\TestScripts\test_Data_Extraction.py -v -s --log-file=Logs/logs_extraction.log --html=Reports/test_results.html
+#### to run smoke.regression test cases
+# pytest .\TestScripts\test_Data_Extraction.py -v -s --log-file=Logs/logs_extraction.log --html=Reports/test_results.html -m smoke
+# pytest .\TestScripts\test_Data_Extraction.py -v -s --log-file=Logs/logs_extraction.log --html=Reports/test_results.html -m regression
+
+### To execute all tests
+
+ pytest  -v -s --log-file=Logs/logs_extraction.log --html=Reports/test_results.html
+
+#### add date and time stamp for log file and html repot file
+
+$ts = Get-Date -Format "yyyyMMdd_HHmmss"
+pytest -v -s `
+  --log-file=Logs/logs_extraction_$ts.log `
+  --html=Reports/test_results_$ts.html --self-contained-html
+
+'''
