@@ -7,3 +7,9 @@
 2025-09-26 21:47:35,284,284 datacompy.fugue WARNING Please note that you are missing the optional dependency: fugue. If you need to use this functionality it must be installed.
 2025-09-26 21:47:37,933,933 datacompy.snowflake WARNING Please note that you are missing the optional dependency: snowflake. If you need to use this functionality it must be installed.
 2025-09-26 21:47:37,954,954 datacompy.spark.sql WARNING Please note that you are missing the optional dependency: spark. If you need to use this functionality it must be installed.
+2025-09-29 18:53:30,423,423 datacompy.fugue WARNING Please note that you are missing the optional dependency: fugue. If you need to use this functionality it must be installed.
+2025-09-29 18:53:37,616,616 datacompy.snowflake WARNING Please note that you are missing the optional dependency: snowflake. If you need to use this functionality it must be installed.
+2025-09-29 18:53:37,700,700 datacompy.spark.sql WARNING Please note that you are missing the optional dependency: spark. If you need to use this functionality it must be installed.
+2025-10-09 14:19:54,163,163 datacompy.fugue WARNING Please note that you are missing the optional dependency: fugue. If you need to use this functionality it must be installed.
+2025-10-09 14:19:56,994,994 datacompy.snowflake WARNING Please note that you are missing the optional dependency: snowflake. If you need to use this functionality it must be installed.
+2025-10-09 14:19:57,020,20 datacompy.spark.sql WARNING Please note that you are missing the optional dependency: spark. If you need to use this functionality it must be installed.

@@ -1,0 +1,3 @@
+2025-10-09 06:58:33,295,295 datacompy.fugue WARNING Please note that you are missing the optional dependency: fugue. If you need to use this functionality it must be installed.
+2025-10-09 06:58:38,479,479 datacompy.snowflake WARNING Please note that you are missing the optional dependency: snowflake. If you need to use this functionality it must be installed.
+2025-10-09 06:58:38,517,517 datacompy.spark.sql WARNING Please note that you are missing the optional dependency: spark. If you need to use this functionality it must be installed.
